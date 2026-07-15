@@ -28,19 +28,19 @@ A minimal PyTorch implementation of [PixGS: Pixel-Space Diffusion for Direct 3D 
 Smoke test:
 
 ```bash
-python pixgs.py --smoke
+python main.py --smoke
 ```
 
 Train on the toy dataset:
 
 ```bash
-python pixgs.py
+python main.py
 ```
 
 Use the CUDA `gsplat` renderer:
 
 ```bash
-python pixgs.py --renderer gsplat
+python main.py --renderer gsplat
 ```
 
 Outputs are written to `out_pixgs_mini/`.
